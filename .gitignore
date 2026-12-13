@@ -4,4 +4,3 @@
 *.key
 .DS_Store
 .obsidian/
-.qwen/settings.local.json
